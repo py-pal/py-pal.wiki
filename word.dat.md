@@ -7,7 +7,7 @@ with open(filename, 'rb') as f:
         line = f.read(10)
         if not line:
             break
-        print(f"{count}:{line.decode('big5')}")
+        print(f"{count}. {line.decode('big5')}")
         count +=1
 ```
 
