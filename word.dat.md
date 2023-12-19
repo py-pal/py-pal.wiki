@@ -11,8 +11,8 @@ with open(filename, 'rb') as f:
         count +=1
 ```
 
-0. 
-1.           
+0. 空字节
+1. 空字节        
 2. 經驗值    
 3. 狀態      
 4. 仙術      
