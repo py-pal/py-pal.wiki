@@ -1,5 +1,15 @@
-每十个字节为一组数据,一共564组数据
-
+每十个字节为一组数据,一共564组数据:
+``` python 
+filename = "WORD.dat"
+count = 0
+with open(filename, 'rb') as f:
+    while True:
+        line = f.read(10)
+        if not line:
+            break
+        print(f"{count}:{line.decode('big5')}")
+        count +=1
+```
 0:
 1:          
 2:經驗值    
