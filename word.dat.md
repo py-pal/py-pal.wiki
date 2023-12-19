@@ -10,6 +10,7 @@ with open(filename, 'rb') as f:
         print(f"{count}:{line.decode('big5')}")
         count +=1
 ```
+
 0:
 1:          
 2:經驗值    
