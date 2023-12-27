@@ -1,9 +1,8 @@
-`python    
 with open(source_file_path, "rb") as f:
     lines = f.read().splitlines()
     for line in lines:
         print(f"{line.decode('cp950')}")
-`
+
 
 本說明檔由 Eric-Chen 整理
 http://hi.baidu.com/eric_chensoft
